@@ -20,7 +20,7 @@ Software engineer at Expedia. I build backend systems in Java and Kotlin — dis
 
 <img src="https://github-readme-stats.shion.dev/api?username=isinghayush007&theme=dark&hide_border=false&include_all_commits=true&count_private=true&custom_title=GitHub%20Stats" width="495">
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=isinghayush007&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" width="495">
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=isinghayush007&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ### 🏆 Achievements:
 
